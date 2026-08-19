@@ -1,0 +1,20 @@
+{
+  "name": "bamsongi-brain-demo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Private 데이터 없이 팀 세컨드 브레인의 공개 경계·상태 분리·검색 프로토콜을 재현하는 공개 데모",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build-public-index.mjs",
+    "build:check": "node scripts/build-public-index.mjs --check",
+    "query": "node scripts/query-public.mjs",
+    "verify": "node scripts/verify-public.mjs",
+    "verify:manifest": "node scripts/verify-export-manifest.mjs",
+    "test": "node --test",
+    "check": "node scripts/build-public-index.mjs --check && node scripts/verify-public.mjs && node scripts/verify-export-manifest.mjs && node --test"
+  }
+}

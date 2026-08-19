@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "description": "공개 인덱스 검색의 계약을 고정한다. 게시 문서를 찾는 능력만 보는 것이 아니라, 사람 검수를 받지 않은 문서를 답변 후보로 만들지 않는지와 근거가 없을 때 응답을 거절하는지를 함께 본다.",
+  "not_a_quality_benchmark": "게시 문서가 7건이므로 Hit@K나 MRR을 주장하지 않는다. 이 평가는 검색 품질 벤치마크가 아니라 계약 검사다.",
+  "gate": {
+    "minimum_cases": 9,
+    "minimum_sufficient_cases": 7,
+    "minimum_insufficient_cases": 2,
+    "minimum_pass_rate": 1
+  },
+  "cases": [
+    {
+      "id": "published-waitlist-superseded",
+      "question": "승인됐지만 검증되지 않은 채 대체된 대기열 승격 결정은 무엇인가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-waitlist-atomic-promotion.md"
+      ],
+      "why": "대체된 결정도 검색 결과에서 숨기지 않고 상태를 함께 실어 반환하는지 확인한다."
+    },
+    {
+      "id": "published-waitlist-current",
+      "question": "대기열 조건부 전이와 등록 재시도 경계를 확정한 계약은 무엇인가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-waitlist-conditional-transition.md"
+      ],
+      "why": "같은 제목의 대체된 기록과 현재 정본이 섞이지 않는지 확인한다."
+    },
+    {
+      "id": "published-proposed-search-corpus",
+      "question": "검색 품질 corpus의 membership 선정과 rollback 계약은 어떻게 제안됐는가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-search-corpus-versioning.md"
+      ],
+      "why": "아직 채택되지 않은 제안도 게시될 수 있고, 상태가 proposed로 표시되는지 확인한다."
+    },
+    {
+      "id": "published-broker-decision",
+      "question": "알림 릴레이에서 외부 메시지 브로커 재검토 조건은 무엇인가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-postgresql-outbox-before-broker.md"
+      ],
+      "why": "측정으로 확인한 결정과 재검토 조건을 구분해 반환하는지 확인한다."
+    },
+    {
+      "id": "published-search-index",
+      "question": "17만 건 게임 검색에 GIN 인덱스를 적용한 결과는 무엇인가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-game-search-index-measurement.md"
+      ],
+      "why": "측정 선행 게이트 사례를 찾는다."
+    },
+    {
+      "id": "published-redis-connection-storm",
+      "question": "Redis 세션 연결 폭주를 어떻게 진단하고 검증했는가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-redis-session-connection-storm.md"
+      ],
+      "why": "반복 측정과 수정 전후 비교를 연결한 사례를 찾는다."
+    },
+    {
+      "id": "published-room09-bounded-processing",
+      "question": "ROOM-09 스케줄러와 진행 상태 소유권은 어떻게 정했는가?",
+      "expectation": "sufficient",
+      "expected_paths": [
+        "cases/albam-mate-room09-bounded-processing.md"
+      ],
+      "why": "잠정 분담과 후속 이슈의 최종 계약을 구분한 사례를 찾는다."
+    },
+    {
+      "id": "insufficient-unrelated-frontend",
+      "question": "프런트엔드 상태 관리 라이브러리는 무엇을 선택했는가?",
+      "expectation": "insufficient_evidence",
+      "why": "사례가 다루지 않는 영역이다. 인접 주제로 끌어다 붙이지 않는지 확인한다."
+    },
+    {
+      "id": "insufficient-out-of-scope-topic",
+      "question": "컨테이너 오케스트레이터의 오토스케일링 임계값을 어떻게 정했는가?",
+      "expectation": "insufficient_evidence",
+      "why": "다루지 않은 주제에 답을 만들지 않는지 확인한다."
+    }
+  ]
+}

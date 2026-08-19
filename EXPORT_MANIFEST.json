@@ -1,0 +1,122 @@
+{
+  "content_roots": [
+    "cases"
+  ],
+  "description": "공개 입력이 될 수 있는 파일의 전체 allowlist다. 여기 없는 content 파일은 빌드와 공개 인덱스에 들어갈 수 없다. Private 저장소의 commit SHA, 로컬 경로, 내부 문서 식별자는 넣지 않는다.",
+  "files": [
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-game-search-index-measurement.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/yejin/keyword-search-index-decision-2026-08-11.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/src/main/resources/db/vendor-migration/postgresql/V26__add_game_name_trigram_index.sql",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/src/postgresTest/java/cloud/bamsongi/albammate/game/GameNameSearchIndexPostgresTest.java",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/guides/P1_SEARCH_PERFORMANCE.md"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "a1c7876a3a9f5640899986bd7f87a71385c3717b13d8c638ff8a217d8779168f"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-postgresql-outbox-before-broker.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/jiho/auth-notification-capacity-2026-08-11.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/jiho/notification-broker-decision-2026-08-11.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/jiho/auth-notification-bottleneck-campaign-2026-08-13.md"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "67ba3fe6f69826b56d4bb9a63df344da36cc1344eba89b2d71cbce464ae02b7a"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-redis-session-connection-storm.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/eungi/chat-delivery-capacity-2026-08-12-repeat.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/eungi/chat-delivery-capacity-2026-08-12-after-607.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/k6/eungi/chat-delivery-capacity-2026-08-13-after-607-repeat.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/src/main/java/cloud/bamsongi/albammate/infra/redis/RedisSessionConfiguration.java",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/src/main/java/cloud/bamsongi/albammate/infra/redis/RedisConnectionRuntimeConfiguration.java"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "c97c1b5f8ae939518fc19153b1b0320de7b58884efec5a28bf11e5ace4676824"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-room09-bounded-processing.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/room/0036-bounded-room-state-transition-processing.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/platform/0038-multi-instance-session-and-scheduler-coordination.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/measurements/room-09-bounded-processing-baseline.md",
+        "https://github.com/bamsongi-club/albam-mate/issues/390",
+        "https://github.com/bamsongi-club/albam-mate/issues/504"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "2f868ff95a299bd292f06e1e9111e74edc152d00c4c9c6c3b2159df6e5aa5006"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-search-corpus-versioning.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/game/0072-search-quality-corpus-membership-and-versioning.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/game/README.md",
+        "https://github.com/bamsongi-club/albam-mate/issues/712"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "4ef7d88fbd4e6c957916404c2e62c399369e81e94a84a0b0f7e2a01df7da5ebe"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-waitlist-atomic-promotion.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/5c75fd8cb94ff9e95cf2654bcadfc44d34acf988/docs/adr/participation/0037-room-waitlist-latest-state-atomic-promotion.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/c89f60113d23255adc2be6acfe1dbb88cc464fa9/docs/adr/participation/0037-room-waitlist-latest-state-atomic-promotion.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/85f8426a0e3042ebd01cb4debb6f26a0349c630a/docs/adr/participation/0037-room-waitlist-latest-state-atomic-promotion.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/participation/0037-room-waitlist-latest-state-atomic-promotion.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/participation/README.md"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "c5fdb866611dc876e523d5e02a7a3f3018124bb8dd9aaf42f174f3b752249720"
+    },
+    {
+      "approved_at": "2026-08-19",
+      "content_type": "text/markdown",
+      "path": "cases/albam-mate-waitlist-conditional-transition.md",
+      "public_sources": [
+        "https://github.com/bamsongi-club/albam-mate/blob/aa9ec3f5b94da08006ec1902c1095db82a3e0585/docs/adr/participation/0046-room-waitlist-persistence-conditional-transition-retry.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/2d45bc6195d4a3bb690f54fd6c70ec4a72cd9868/docs/adr/participation/README.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/participation/0043-room-waitlist-persistence-conditional-transition-retry.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/docs/adr/participation/0046-room-waitlist-persistence-conditional-transition-retry.md",
+        "https://github.com/bamsongi-club/albam-mate/blob/f2f2fc432b371b2f13f2ea9d7446d349ced73550/src/postgresTest/java/cloud/bamsongi/albammate/room/RoomWaitlistConcurrencyPostgresTest.java",
+        "https://github.com/bamsongi-club/albam-mate/pull/434",
+        "https://github.com/bamsongi-club/albam-mate/pull/630",
+        "https://github.com/bamsongi-club/albam-mate/pull/632",
+        "https://github.com/bamsongi-club/albam-mate/issues/355"
+      ],
+      "publication_state": "published",
+      "review_state": "human-approved",
+      "sha256": "7d3bb344ea759043e10c46871e9d6936e5043cbc283cde5d69d0a818dc599ff8"
+    },
+    {
+      "approved_at": "",
+      "content_type": "text/markdown",
+      "path": "cases/README.md",
+      "public_sources": [],
+      "publication_state": "navigation",
+      "review_state": "not-applicable",
+      "sha256": "a7c5eca68a6b80d36f281ae0548018af91fa866b06b5ae28eae260ee598e2657"
+    }
+  ],
+  "schema_version": 1
+}

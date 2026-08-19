@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "description": "마지막으로 로컬에서 실행한 검증 명령과 결과를 남긴다. 이 파일은 실행 근거 기록이며 승인 기록이 아니다.",
+  "recorded_at": "2026-08-19",
+  "runtime": {
+    "node_engine_requirement": ">=20",
+    "local_node_version": "v24.14.0",
+    "ci_node_version": "20 (workflow configured)",
+    "ci_execution": "external_check: commit별 실행 결과는 GitHub Actions 상태에서 확인하며 같은 commit 내부에 자기 실행 결과를 기록하지 않는다",
+    "external_dependencies": "없음",
+    "npm_packages": "없음"
+  },
+  "public_index_sha256": "98893a36a76a8451132745afb1f8ab3424c0aa77b98f6c92e36b7607c7ba8c09",
+  "published_documents": [
+    "cases/albam-mate-game-search-index-measurement.md",
+    "cases/albam-mate-postgresql-outbox-before-broker.md",
+    "cases/albam-mate-redis-session-connection-storm.md",
+    "cases/albam-mate-room09-bounded-processing.md",
+    "cases/albam-mate-search-corpus-versioning.md",
+    "cases/albam-mate-waitlist-atomic-promotion.md",
+    "cases/albam-mate-waitlist-conditional-transition.md"
+  ],
+  "pending_human_review_documents": [],
+  "current_state": {
+    "summary": "공개 GitHub 근거만으로 구성한 실제 사례 일곱 건의 정확한 바이트와 공개 범위를 jiho가 승인한 상태다.",
+    "publication_result": "사례 일곱 건이 모두 human-approved와 published 조건을 충족해 공개 인덱스에 포함됐다.",
+    "approval_dependent_tests": "게시 문서 일곱 건과 근거 부족 응답 두 건을 포함한 검색 계약을 전체 검사에서 확인한다."
+  },
+  "commands": [
+    {
+      "command": "node scripts/build-public-index.mjs",
+      "result": "pass",
+      "note": "게시 문서 7건으로 인덱스를 생성했다. 사람 검수 대기 사례는 없다."
+    },
+    {
+      "command": "npm run check",
+      "result": "pass",
+      "note": "텍스트 39건의 공개 경계, 인덱스 일치, allowlist manifest와 테스트 45건을 확인했다. published 7건, pending_human_review 0건, navigation 1건."
+    }
+  ],
+  "case_source_verification": {
+    "verified_at": "2026-08-19",
+    "baseline_ref": "f2f2fc432b371b2f13f2ea9d7446d349ced73550",
+    "historical_refs": [
+      "5c75fd8cb94ff9e95cf2654bcadfc44d34acf988",
+      "c89f60113d23255adc2be6acfe1dbb88cc464fa9",
+      "85f8426a0e3042ebd01cb4debb6f26a0349c630a",
+      "aa9ec3f5b94da08006ec1902c1095db82a3e0585",
+      "2d45bc6195d4a3bb690f54fd6c70ec4a72cd9868"
+    ],
+    "confirmed": [
+      "ADR-0037의 상태가 5c75fd8c에서 제안됨, c89f6011에서 승인됨, 85f8426a에서 대체됨이며 결정일은 승인 시점에 미정에서 2026-08-01로 채워졌다.",
+      "ADR-0037은 세 커밋 전체에서 검증 열이 미검증이었고 검증됨이 된 적이 없다.",
+      "ADR-0046은 aa9ec3f5에서 승인됨·미검증이고 2d45bc61에서 상태는 그대로인 채 검증 열만 검증됨으로 바뀌었다.",
+      "ADR-0043과 ADR-0046의 제목이 문자 그대로 같고 재신청 조건 표현만 다르다.",
+      "ADR-0072는 기준 커밋에서 상태 제안됨, 결정일 미정, 검증 미검증이다.",
+      "ADR-0046 검증 절이 명명한 테스트 파일이 기준 커밋에 존재하고, 자동 승격 PR #434의 Build와 후속 동시성 PR #630·#632의 PostgreSQL 두 shard를 포함한 CI gate가 통과했다.",
+      "알림 최초 재현 장애는 PostgreSQL relay가 아니라 App cgroup OOM이며, 조건을 바로잡은 알림 캠페인은 9회 모두 통과했다.",
+      "마이그레이션이 pg_trgm 확장과 ix_games_name_lower_trgm GIN 인덱스를 만든다.",
+      "측정 문서가 검색 단독 p95 3,034.1ms → 9.7ms와 현실 혼합 전체 p95 12,748.7ms 실패를 함께 기록한다.",
+      "Redis 수정 전 세 캠페인에서 연결 결함이 반복됐고, 수정 뒤 서로 다른 두 release에서 HTTP 500과 Redis 연결 예외가 0건이었다.",
+      "ROOM-09 측정은 대형 10,000개 due ROOM에서 제한 처리의 실행시간 감소와 처리량 증가를 기록하고 초기 운영값을 별도 승인했다.",
+      "사례 일곱 건 모두 deployed 또는 운영 성과를 주장하지 않는다."
+    ],
+    "not_confirmed": [
+      "ADR-0046 관련 공개 PR의 통과한 CI는 확인했지만 이 데모 작업 공간에서 프로젝트 테스트를 다시 실행하지 않았다.",
+      "측정 원자료를 이 데모에서 재실행하지 않았다.",
+      "통제 환경의 결과를 운영 성과로 확인하지 않았다.",
+      "기준 커밋 이후 ADR-0072가 승인됐는지 확인하지 않았다."
+    ]
+  },
+  "retrieval_contract": {
+    "eval_file": "evals/public-retrieval-cases.json",
+    "cases": 9,
+    "sufficient_cases": 7,
+    "insufficient_evidence_cases": 2,
+    "note": "검색 품질 벤치마크가 아니다. 승인된 문서가 상태와 근거를 포함해 답변 후보가 되는지와 근거 부족 시 응답을 거절하는지를 확인하는 계약 검사다."
+  },
+  "not_claimed": [
+    "검색 품질 지표",
+    "생산성 또는 품질 향상 효과",
+    "공개 경계 탐지의 완전성",
+    "GitHub Actions 실행 완료"
+  ]
+}
